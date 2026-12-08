@@ -1,0 +1,40 @@
+# 日本节点 - Clash Verge 配置
+# 导入方法：Clash Verge → 左侧“配置” → 右上角“新建” → “本地文件” → 选择这个 yaml 文件
+# 导入后去左侧“代理”选节点，点“日本-VLESS”就能用
+
+proxies:
+  - name: "日本-VLESS"
+    type: vless
+    server: 134.122.194.184
+    port: 59541
+    uuid: f52800ee-70d0-4009-899e-e747fdb2d3e1
+    network: tcp
+    tls: true
+    udp: true
+    flow: xtls-rprx-vision
+    servername: apple.com
+    reality-opts:
+      public-key: qXWuI5AKiW75qufTIKNXnt0FX7AbxJ6dttmIwI-n8KAg
+      short-id: a3225895
+    client-fingerprint: chrome
+
+  - name: "日本-HY2"
+    type: hysteria2
+    server: 134.122.194.184
+    port: 21594
+    password: f52800ee-70d0-4009-899e-e747fdb2d3e1
+    sni: www.bing.com
+    alpn:
+      - h3
+    skip-cert-verify: true
+
+proxy-groups:
+  - name: "PROXY"
+    type: select
+    proxies:
+      - 日本-VLESS
+      - 日本-HY2
+      - DIRECT
+
+rules:
+  - MATCH,PROXY
