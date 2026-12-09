@@ -14,7 +14,7 @@ proxies:
     flow: xtls-rprx-vision
     servername: apple.com
     reality-opts:
-      public-key: qXWuI5AKiW75qufTIKNXnt0FX7AbxJ6dttmIwI-n8KA
+      public-key: qXWuI5AKiW75quFtIKNXnt0FX7AbxJ6dttmwI-n8KAg
       short-id: a3225895
     client-fingerprint: chrome
 
