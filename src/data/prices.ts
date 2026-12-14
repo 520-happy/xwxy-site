@@ -22,7 +22,7 @@ export interface PriceData {
 }
 
 export const PRICE_DATA: PriceData = {
-  updated: "2026-12-13 13:11",
+  updated: "2026-12-14 04:58",
   platforms: [
     {
       name: "OPPO 官网",
