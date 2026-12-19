@@ -18,38 +18,11 @@ proxies:
       short-id: 33e5d8ef14a94f32
     client-fingerprint: chrome
 
-  - name: "日本-VLESS"
-    type: vless
-    server: 134.122.194.184
-    port: 59541
-    uuid: f52800ee-70d0-4009-899e-e747fdb2d3e1
-    network: tcp
-    tls: true
-    udp: true
-    flow: xtls-rprx-vision
-    servername: apple.com
-    reality-opts:
-      public-key: qXWuI5AKiW75quFtIKNXnt0FX7AbxJ6dttmwI-n8KAg
-      short-id: a3225895
-    client-fingerprint: chrome
-
-  - name: "日本-HY2"
-    type: hysteria2
-    server: 134.122.194.184
-    port: 21594
-    password: f52800ee-70d0-4009-899e-e747fdb2d3e1
-    sni: www.bing.com
-    alpn:
-      - h3
-    skip-cert-verify: true
-
 proxy-groups:
   - name: "PROXY"
     type: select
     proxies:
       - 东京-Reality
-      - 日本-VLESS
-      - 日本-HY2
       - DIRECT
 
 rules:
