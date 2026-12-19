@@ -1,8 +1,23 @@
 # 日本节点 - Clash Verge 配置
 # 导入方法：Clash Verge → 左侧“配置” → 右上角“新建” → “本地文件” → 选择这个 yaml 文件
-# 导入后去左侧“代理”选节点，点“日本-VLESS”就能用
+# 导入后去左侧“代理”选节点，点“东京-Reality”就能用
 
 proxies:
+  - name: "东京-Reality"
+    type: vless
+    server: 45.137.180.13
+    port: 443
+    uuid: 8d75480a-ddab-46fa-85de-425be7d23972
+    network: tcp
+    tls: true
+    udp: true
+    flow: xtls-rprx-vision
+    servername: www.microsoft.com
+    reality-opts:
+      public-key: SPvG7T7KmEQSA21dTOSRcLjh7RWhzM1JpvQIYZUqu0o
+      short-id: 33e5d8ef14a94f32
+    client-fingerprint: chrome
+
   - name: "日本-VLESS"
     type: vless
     server: 134.122.194.184
@@ -32,6 +47,7 @@ proxy-groups:
   - name: "PROXY"
     type: select
     proxies:
+      - 东京-Reality
       - 日本-VLESS
       - 日本-HY2
       - DIRECT
